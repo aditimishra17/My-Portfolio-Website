@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aditi Mishra | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Aditi<span> Mishra</span></div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Hi, I'm <span>Aditi Mishra</span></h1>
+      <p>Full stack | Machine learning | Cloud</p>
+      <button class="btn" onclick="scrollToSection('projects')">View My Work</button>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2 class="section-title"> My Projects</h2>
+    <div class="project-grid">
+
+      <div class="project-card">
+        <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d');"></div>
+        <div class="project-info">
+          <h3>Deepfake Audio Generation & Detection</h3>
+          <p>Developed a pipeline for deepfake audio generation and detection,
+ applied CNN-based classifiers on MFCC and spectrogram features to achieve high accuracy.</p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c');"></div>
+        <div class="project-info">
+          <h3>YouTube Sentiment Analyzer</h3>
+          <p>Developed an NLP & ML pipeline integrating YouTube API for
+ automated comment fetching, spam filtering, sentiment analysis.</p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1591696205602-2f950c417cb9');"></div>
+        <div class="project-info">
+          <h3>RAG-based Document QA System</h3>
+          <p> Developed a Retrieval-Augmented Generation (RAG) system for secure
+ question answering on military documents. Worked with LLMs, vector databases, and embedding models to improve
+ retrieval accuracy</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+  <h2>Contact Me</h2>
+  <p>Let's connect and create something awesome together</p>
+  <div class="social links">
+    <a href="https://mail.google.com/mail/u/0/#inbox" class="btn">Email Me</a>
+    <a href="https://www.linkedin.com/in/aditi-mishra-312666259/" target="_blank" class="btn">LinkedIn</a>
+    <a href="https://github.com/aditimishra17" target="_blank" class="btn">GitHub</a>
+  </div>
+</section>
+
+
+  <footer>
+    <p>© 2025 Aditi Mishra | Crafted with love</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
